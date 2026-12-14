@@ -7,10 +7,16 @@ is slightly too honest to be safe.
 
 import os
 
+# Drafts were scored against the judge's brief (funny first, then
+# honest, then recognisable; no stock traffic/sick-pet/outage lines).
+# The winner confesses the real failure: the work was easy, the shame
+# spiral about forgetting it ate the week.
 LINE = (
     "I wasn't blocked, just embarrassed: the task took an hour, "
     "but admitting I'd forgotten it until Friday took the whole week."
 )
+
+assert 1 <= len(LINE) <= 280
 
 
 def main() -> None:
